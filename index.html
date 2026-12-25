@@ -1,1 +1,77 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layan vs Me</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <span>♡ HEARTBREAK ARCADE</span>
+      <span>PLAYER 1: LAYAN</span>
+    </header>
+
+    <section class="intro">
+      <p>THE FINAL ROUND</p>
+      <h1>LAYAN <span>VS</span> ME</h1>
+      <p>One arena. Two hearts. Only one winner.</p>
+    </section>
+
+    <section class="cabinet">
+      <div class="hud">
+        <div class="fighter">
+          <strong>LAYAN</strong>
+          <small>THE HEARTBREAKER</small>
+          <div class="health"><div id="layanHealth"></div></div>
+        </div>
+
+        <div class="round">ROUND 01 ♡</div>
+
+        <div class="fighter enemy">
+          <strong>ME</strong>
+          <small>THE FINAL BOSS</small>
+          <div class="health"><div id="meHealth"></div></div>
+        </div>
+      </div>
+
+      <div class="arena">
+        <canvas id="game" width="900" height="450"></canvas>
+
+        <div class="overlay" id="overlay">
+          <p>A VERY PERSONAL SHOWDOWN</p>
+          <h2>READY, LAYAN?</h2>
+          <p>It's time to settle this in the arena.</p>
+          <button id="start">START FIGHT ♡</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        MOVE: A / D &nbsp; | &nbsp;
+        JUMP: W &nbsp; | &nbsp;
+        PUNCH: J &nbsp; | &nbsp;
+        KICK: K &nbsp; | &nbsp;
+        HEART BLAST: L
+      </div>
+
+      <div class="mobile-controls">
+        <button data-key="a">◀</button>
+        <button data-key="w">JUMP</button>
+        <button data-key="d">▶</button>
+        <button data-key="j">PUNCH</button>
+        <button data-key="k">KICK</button>
+        <button data-key="l">♡</button>
+      </div>
+    </section>
+
+    <footer>
+      MADE WITH LOVE (AND A LITTLE DRAMA) ♡
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
+
